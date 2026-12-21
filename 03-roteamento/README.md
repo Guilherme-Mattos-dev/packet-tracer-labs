@@ -12,6 +12,8 @@ Laboratório feito no Cisco Packet Tracer, em duas partes. Na **Parte A**, um ro
 
 ## Parte A: roteador com duas redes
 
+A Parte A foi feita primeiro e depois transformada na Parte B no mesmo projeto, então ela está documentada só pelos prints e comandos desta seção.
+
 ### Topologia
 
 ![Topologia inicial](img/01-topologia-inicial.png)
@@ -125,7 +127,7 @@ Depois do ping, a tabela ARP do PC0 (`arp -a`) só tem a entrada do **gateway** 
 
 ## Parte B: router-on-a-stick
 
-Partindo do arquivo da Parte A (salvo como `lab03b-router-on-a-stick.pkt`), o SW2 foi removido e os quatro PCs passaram a usar o SW1. O R1 usa **apenas a porta Gi0/0**, ligada ao trunk do SW1. Os IPs e gateways dos PCs não mudaram.
+Partindo da rede da Parte A, o SW2 foi removido e os quatro PCs passaram a usar o SW1. O R1 usa **apenas a porta Gi0/0**, ligada ao trunk do SW1. Os IPs e gateways dos PCs não mudaram.
 
 | PC | Porta do SW1 | VLAN | IP | Gateway |
 | --- | --- | --- | --- | --- |
@@ -255,5 +257,5 @@ No SW1, o quadro que vem do roteador chega **com a etiqueta 802.1Q** pelo trunk 
 
 | Arquivo | Descrição |
 | --- | --- |
-| `lab03b-router-on-a-stick.pkt` | Parte B: router-on-a-stick |
+| `lab03b-router-on-a-stick.pkt` | Arquivo do Packet Tracer, com a Parte B (router-on-a-stick). A Parte A está documentada pelos prints e comandos acima, sem arquivo separado |
 | `img/` | Prints usados neste relatório |
