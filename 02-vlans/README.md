@@ -177,5 +177,5 @@ A **sub-rede** decide se o PC chega a perguntar (ARP); a **VLAN** decide quem ou
 
 | Arquivo | Descrição |
 | --- | --- |
-| `lab02-vlans.pkt` | Arquivo do Packet Tracer (copiar para esta pasta) |
+| `lab02-vlans.pkt` | Arquivo do Packet Tracer |
 | `img/` | Prints usados neste relatório |
