@@ -255,6 +255,6 @@ No SW1, o quadro que vem do roteador chega **com a etiqueta 802.1Q** pelo trunk 
 
 | Arquivo | Descrição |
 | --- | --- |
-| `lab03-roteamento.pkt` | Parte A: roteador e duas redes (copiar para esta pasta) |
-| `lab03b-router-on-a-stick.pkt` | Parte B: router-on-a-stick (copiar para esta pasta) |
+| `lab03-roteamento.pkt` | Parte A: roteador e duas redes  |
+| `lab03b-router-on-a-stick.pkt` | Parte B: router-on-a-stick (em breve) |
 | `img/` | Prints usados neste relatório |
