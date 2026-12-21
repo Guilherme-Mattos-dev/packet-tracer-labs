@@ -8,7 +8,7 @@ Laboratórios de redes feitos no Cisco Packet Tracer. Cada pasta é um projeto, 
 | --- | --- | --- | --- |
 | 01 | [Rede local básica](01-rede-basica/) | Endereçamento IP, ping, ARP e modo Simulation | Concluído |
 | 02 | [VLANs e trunk](02-vlans/) | Separar a rede em grupos lógicos | Concluído |
-| 03 | Roteamento entre redes | Roteador e gateway | Planejado |
+| 03 | [Roteamento entre redes](03-roteamento/) | RAoteador, gateway e router-on-a-stick | Concluído (desafios extras pendentes) |
 | 04 | DHCP e DNS | IPs automáticos e acesso por nome | Planejado |
 | 05 | Rotas estáticas e OSPF | Roteamento entre vários roteadores | Planejado |
 | 06 | ACLs e segurança | Controle de tráfego e proteção de portas | Planejado |
@@ -32,6 +32,10 @@ packet-tracer-labs/
 ├── 02-vlans/
 │   ├── README.md
 │   ├── lab02-vlans.pkt
+│   └── img/
+├── 03-roteamento/
+│   ├── README.md
+│   ├── lab03b-router-on-a-stick.pkt
 │   └── img/
 └── ...
 ```
